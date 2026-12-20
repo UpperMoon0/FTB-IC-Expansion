@@ -56,7 +56,7 @@ When changing generator output values, keep in mind that IC Expansion intentiona
 Player-visible behavior changes should be reflected in all relevant surfaces in the same pull request:
 
 - root `README.md`;
-- `curseforge/CORE.md` or `curseforge/GENERATORS.md`;
+- `curseforge/core/CURSEFORGE.md` or `curseforge/generators/CURSEFORGE.md`;
 - the matching versioned changelog;
 - 1.19.2 Patchouli pages when legacy gameplay changes;
 - 26.1.2 GuideME pages when modern gameplay changes.
